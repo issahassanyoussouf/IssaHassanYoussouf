@@ -29,8 +29,6 @@
 ![Bash](https://img.shields.io/badge/Bash-121011?style=flat&logo=gnubash&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
 
----
-
 ## Projets et Expériences
 
 ### Formations
@@ -54,15 +52,11 @@
 - Analyse des logs, sniffing réseau, détection d’injections  
 - Simulations d’attaques, scans de ports, énumérations de services
 
----
-
 ## GitHub Activity
 
 <div align="center">
   <img src="https://issahassanyoussouf.github.io/IssaHassanYoussouf/github-contribution-grid-snake.svg" alt="Animation Snake Graph" />
 </div>
-
----
 
 ## Me retrouver
 
