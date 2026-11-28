@@ -6,8 +6,6 @@
 <h3 align="center"> CSEDP | Étudiant en Administration des Réseaux Multimédias | Passionné par la Sécurité des Systèmes d’Information</h3>
 <h4 align="center"> Cyber-Ingénieur en devenir | Apprentissage continu | Ouvert aux collaborations</h4>
 
----
-
 ## À propos de moi
   
 - Déterminé à renforcer la sécurité numérique  
@@ -15,8 +13,6 @@
 - En autoformation permanente : labs, CTFs, outils offensifs/défensifs  
 - Domaines d’intérêt : Pentesting • Forensic • Sécurité Cloud • Détection d’intrusion  
 - Objectif : devenir un professionnel complet en cybersécurité  
-
----
 
 ## Stack Technique
 
