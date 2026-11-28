@@ -74,7 +74,7 @@
   <a href="https://linkedin.com/in/issahassanyoussouf" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:issahasyouf68@yahoo.com" target="_blank">
+  <a href="mailto:issa.has.pro@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/YahooMail-6001D2?style=for-the-badge&logo=yahoo&logoColor=white" alt="Email" />
   </a>
   <a href="https://twitter.com/IssaHassanYouf" target="_blank">
