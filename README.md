@@ -38,8 +38,8 @@
 ## Projets et Expériences
 
 ### 🎓 Formations
-- 📘 Étudiant en réseau et sécurité à l’Institut universitaire du Golfe de Guinée  
-  → En cours
+- 📘 Étudiant en Administration des Réseaux Multimédias à l'IUT de Colmar
+- 📘 Étudiant en Réseau et Sécurité à l’Institut Universitaire du Golfe de Guinée  
 - 📘 Développement Web pour débutants par l’Organisation internationale de la Francophonie  
   → HTML • CSS • JavaScript • Responsive Design
 
